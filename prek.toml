@@ -45,7 +45,7 @@ hooks = [
   { id = "commitizen-branch", stages = ["pre-push"], priority = 9999 }
 ]
 repo = "https://github.com/commitizen-tools/commitizen"
-rev = "v4.19.4"
+rev = "v4.20.1"
 
 [[repos]]
 hooks = [
@@ -62,7 +62,7 @@ hooks = [
   }
 ]
 repo = "https://github.com/astral-sh/uv-pre-commit"
-rev = "0.13.9"
+rev = "0.13.10"
 
 [[repos]]
 hooks = [
@@ -116,7 +116,7 @@ hooks = [
   }
 ]
 repo = "https://github.com/zizmorcore/zizmor-pre-commit"
-rev = "v1.32.0"
+rev = "v1.33.1"
 
 [[repos]]
 hooks = [
@@ -145,14 +145,14 @@ hooks = [
   }
 ]
 repo = "https://github.com/astral-sh/ruff-pre-commit"
-rev = "v0.17.5"
+rev = "v0.17.6"
 
 [[repos]]
 hooks = [
   { id = "ty", name = "Type-checking Python code (ty)", priority = 9999 }
 ]
 repo = "https://github.com/astral-sh/ty-pre-commit"
-rev = "v0.0.107"
+rev = "v0.0.112"
 
 [[repos]]
 hooks = [
