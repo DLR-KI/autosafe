@@ -288,6 +288,12 @@ convention = "google"
 [tool.tombi.format.rules]
 line-width = 80
 
+# Ruff takes rule names in per-file-ignores, but its schema only has codes.
+[[tool.tombi.schemas]]
+root = "tool.ruff.lint.per-file-ignores"
+path = ".tombi/ruff-per-file-ignores.schema.json"
+include = ["pyproject.toml"]
+
 [tool.uv]
 default-groups = "all"
 exclude-newer = "7 days"
